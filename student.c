@@ -6,8 +6,7 @@ int main() {
   float myFloatNum = 5.99;     // Floating point number
   char myLetter = 'D';         // Character
   
-  // Print variables
-  printf("%d\n", myNum);
+  
  
   return 0;
 }
