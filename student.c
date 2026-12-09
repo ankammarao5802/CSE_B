@@ -8,7 +8,6 @@ int main() {
   
   // Print variables
   printf("%d\n", myNum);
-  printf("%f\n", myFloatNum);
-  printf("%c\n", myLetter);
+ 
   return 0;
 }
